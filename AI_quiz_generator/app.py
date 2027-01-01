@@ -15,10 +15,10 @@ from utils.quiz_utils import VALID_OPTIONS, calculate_quiz_results
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="AI Quiz Generator",
+    page_title="QuizCraft AI",
     page_icon="🧠",
-    layout="centered",
-    initial_sidebar_state="expanded",
+    layout="wide",
+    initial_sidebar_state="expanded"
 )
 
 
@@ -159,7 +159,8 @@ def render_sidebar():
 
     with st.sidebar:
 
-        st.title("🧠 Quiz Generator")
+      st.title("🧠 QuizCraft AI")
+st.subheader("Create intelligent quizzes with Generative AI")
 
         st.divider()
 
@@ -180,7 +181,6 @@ def render_sidebar():
 
             st.divider()
 
-            st.subheader("Current Quiz")
 
             st.write(f"**Topic:** {settings['topic']}")
 
